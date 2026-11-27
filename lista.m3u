@@ -63,20 +63,28 @@ http://45.235.37.227:80/bitmehd/index.m3u8
 #EXTINF:-1  group-title="Cartoon Network", Cartoon Network
 http://45.235.37.226/cartoonnetworkhd/index.m3u8
 
-
-http://45.235.37.226/chvhd/index.m3u8
+#EXTINF:-1  group-title="Cinemax", Cinemax
 http://45.235.37.226/cinemaxhd/index.m3u8
-http://45.235.37.227:80/cnnchilehd/index.m3u8
+
+#EXTINF:-1  group-title="Dreamworks", Dreamworks
 http://45.235.37.226/dreamworks/index.m3u8
+
+#EXTINF:-1  group-title="Discovery", Discovery
 http://45.235.37.226/discoveryhd/index.m3u8
+
+#EXTINF:-1  group-title="Discovery Kids", Discovery Kids
 http://45.235.37.226/discoverykidshd/index.m3u8
+
+#EXTINF:-1  group-title="Disney HD", Disney HD
 http://45.235.37.226/disneyhd/index.m3u8
-http://45.235.37.227:80/distritocomediahd/index.m3u8
-http://45.235.37.226/espnhd/index.m3u8
-http://45.235.37.226/espn2hd/index.m3u8
-http://45.235.37.226/espn3hd/index.m3u8
+
+#EXTINF:-1  group-title="FMH Family", FMH Family
 http://45.235.37.228:80/fmhfamily/index.m3u8
+
+#EXTINF:-1  group-title="FMH Kids", FMH Kids
 http://45.235.37.228:80/fmhkids/index.m3u8
+
+
 http://45.235.37.227:80/goldenhd/index.m3u8
 http://45.235.37.226/goldenedgehd/index.m3u8
 http://45.235.37.226/historyhd/index.m3u8

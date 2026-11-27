@@ -1,7 +1,7 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="TELEFE" tvg-name="Telefe" tvg-logo="https://www.google.com/url?q=https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%2528nuevo_logo%2529.png/640px-Telefe_%2528nuevo_logo%2529.png&sa=U&ved=0ahUKEwi_3ojq-5L5AhU5uJUCHRHkC4IQ5hMIBQ&usg=AOvVaw1vpC6XGqadvyHuZy4mKVJj" group-title="General",Telefe
-https://cdn2.eco.cdn.moderntv.eu/econocable/stream/TELEFE/40-hls/live-media.m3u8?_cdn_attrs=account%3Deconocable%2Cresource%3DTELEFE_stream_te&_cdn_session=796275211&_cdn_timestamp=1683980672&_cdn_token=bbea422a5549c9fcde1f70a9e3fd07336ae644b8
+http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
 
 #EXTINF:-1  group-title="Canal 26", Canal 26
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
@@ -11,3 +11,84 @@ https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 
 #EXTINF:-1  group-title="Cine Sony", Cine Sony
 https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+
+#EXTINF:-1  group-title="Animal Planet", Animal Planet
+http://45.235.37.226/animalplanet/index.m3u8
+
+#EXTINF:-1  group-title="Antena 3", Antena 3
+http://45.235.37.226/antena3/index.m3u8
+
+#EXTINF:-1  group-title="Baby TV", Baby TV
+http://45.235.37.228:80/babytv/index.m3u8
+
+#EXTINF:-1  group-title="Boomerang", Boomerang
+http://45.235.37.228:80/boomerang/index.m3u8
+
+#EXTINF:-1  group-title="Cine Latino", Cine Latino
+http://45.235.37.226/cinelatino/index.m3u8
+
+#EXTINF:-1  group-title="Golden Premier", Golden Premier
+http://45.235.37.226/goldenpremier/index.m3u8
+
+#EXTINF:-1  group-title="NatGeo", NatGeo
+http://45.235.37.226/natgeohd/index.m3u8
+
+#EXTINF:-1  group-title="NTN24", NTN24
+http://45.235.37.226/ntn24/index.m3u8
+
+#EXTINF:-1  group-title="RCN Novelas", RCN Novelas
+http://45.235.37.226/rcnnovelas/index.m3u8
+
+#EXTINF:-1  group-title="TNT Novelas", TNT Novelas
+http://45.235.37.227:80/tbs/index.m3u8
+
+#EXTINF:-1  group-title="Tooncast", Tooncast
+http://45.235.37.228:80/tooncast/index.m3u8
+
+#EXTINF:-1  group-title="Warner", Warner
+http://45.235.37.226/warner/index.m3u8
+
+#EXTINF:-1  group-title="Cartoonito", Cartoonito
+http://45.235.37.227:80/cartoonito/index.m3u8
+
+#EXTINF:-1  group-title="Animal Planet", Animal Planet
+http://45.235.37.227:80/animalplanethd/index.m3u8
+
+#EXTINF:-1  group-title="AXN", AXN
+http://45.235.37.226/axnhd/index.m3u8
+
+#EXTINF:-1  group-title="BIT ME", BIT ME
+http://45.235.37.227:80/bitmehd/index.m3u8
+
+#EXTINF:-1  group-title="Cartoon Network", Cartoon Network
+http://45.235.37.226/cartoonnetworkhd/index.m3u8
+
+
+http://45.235.37.226/chvhd/index.m3u8
+http://45.235.37.226/cinemaxhd/index.m3u8
+http://45.235.37.227:80/cnnchilehd/index.m3u8
+http://45.235.37.226/dreamworks/index.m3u8
+http://45.235.37.226/discoveryhd/index.m3u8
+http://45.235.37.226/discoverykidshd/index.m3u8
+http://45.235.37.226/disneyhd/index.m3u8
+http://45.235.37.227:80/distritocomediahd/index.m3u8
+http://45.235.37.226/espnhd/index.m3u8
+http://45.235.37.226/espn2hd/index.m3u8
+http://45.235.37.226/espn3hd/index.m3u8
+http://45.235.37.228:80/fmhfamily/index.m3u8
+http://45.235.37.228:80/fmhkids/index.m3u8
+http://45.235.37.227:80/goldenhd/index.m3u8
+http://45.235.37.226/goldenedgehd/index.m3u8
+http://45.235.37.226/historyhd/index.m3u8
+http://45.235.37.227:80/lasestrellashd/index.m3u8
+http://45.235.37.226/nickhd/index.m3u8
+http://45.235.37.226/pasioneshd/index.m3u8
+http://45.235.37.226/sonyhd/index.m3u8
+http://45.235.37.226/spacehd/index.m3u8
+http://45.235.37.227:80/studiouniversalhd/index.m3u8
+http://45.235.37.227:80/telehithd/index.m3u8
+http://45.235.37.227:80/telehitmusicahd/index.m3u8
+http://45.235.37.226/tnthd/index.m3u8
+http://45.235.37.228:80/universalhd/index.m3u8
+http://45.235.37.228:80/warnerhd/index.m3u8
+http://45.235.37.226/test/index.m3u8

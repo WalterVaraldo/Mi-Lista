@@ -84,19 +84,42 @@ http://45.235.37.228:80/fmhfamily/index.m3u8
 #EXTINF:-1  group-title="FMH Kids", FMH Kids
 http://45.235.37.228:80/fmhkids/index.m3u8
 
-
+#EXTINF:-1  group-title="Golden", Golden
 http://45.235.37.227:80/goldenhd/index.m3u8
+
+#EXTINF:-1  group-title="Golden Edge", Golden Edge
 http://45.235.37.226/goldenedgehd/index.m3u8
+
+#EXTINF:-1  group-title="History", History
 http://45.235.37.226/historyhd/index.m3u8
+
+#EXTINF:-1  group-title="Las Estrellas", Las Estrellas
 http://45.235.37.227:80/lasestrellashd/index.m3u8
+
+#EXTINF:-1  group-title="Nick", Nick
 http://45.235.37.226/nickhd/index.m3u8
+
+#EXTINF:-1  group-title="Pasiones", Pasiones
 http://45.235.37.226/pasioneshd/index.m3u8
+
+#EXTINF:-1  group-title="Sony", Sony
 http://45.235.37.226/sonyhd/index.m3u8
+
+#EXTINF:-1  group-title="Space", Space
 http://45.235.37.226/spacehd/index.m3u8
+
+#EXTINF:-1  group-title="Studio Universal", Studio Universal
 http://45.235.37.227:80/studiouniversalhd/index.m3u8
-http://45.235.37.227:80/telehithd/index.m3u8
+
+
+#EXTINF:-1  group-title="Telehit Musica", Telehit Musica
 http://45.235.37.227:80/telehitmusicahd/index.m3u8
+
+#EXTINF:-1  group-title="TNT", TNT
 http://45.235.37.226/tnthd/index.m3u8
+
+#EXTINF:-1  group-title="Universal", Universal
 http://45.235.37.228:80/universalhd/index.m3u8
+
+#EXTINF:-1  group-title="Warner", Warner
 http://45.235.37.228:80/warnerhd/index.m3u8
-http://45.235.37.226/test/index.m3u8

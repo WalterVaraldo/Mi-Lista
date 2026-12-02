@@ -1,125 +1,202 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="TELEFE" tvg-name="Telefe" tvg-logo="https://www.google.com/url?q=https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%2528nuevo_logo%2529.png/640px-Telefe_%2528nuevo_logo%2529.png&sa=U&ved=0ahUKEwi_3ojq-5L5AhU5uJUCHRHkC4IQ5hMIBQ&usg=AOvVaw1vpC6XGqadvyHuZy4mKVJj" group-title="General",Telefe
-http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
+http://181.209.37.74:8001/play/a08a/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Canal 26", Canal 26
+#EXTINF:-1  group-title="El Nueve"
+http://181.209.37.74:8001/play/a08k/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="El Trece"
+http://181.209.37.74:8001/play/a07b/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="America TV"
+http://181.209.37.74:8001/play/a094/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="TV Publica"
+http://181.209.37.74:8001/play/a0ec/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="Canal 26"
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 
-#EXTINF:-1  group-title="El Trece", El Trece
-https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1  group-title="A24"
+http://181.209.37.74:8001/play/a05u/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Cine Sony", Cine Sony
-https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8
+#EXTINF:-1  group-title="C5N"
+http://181.209.37.74:8001/play/a05v/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Animal Planet", Animal Planet
-http://45.235.37.226/animalplanet/index.m3u8
+#EXTINF:-1  group-title="Cronica TV"
+http://181.209.37.74:8001/play/a05w/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Antena 3", Antena 3
-http://45.235.37.226/antena3/index.m3u8
+#EXTINF:-1  group-title="La Nacion+"
+http://181.209.37.74:8001/play/a05y/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Baby TV", Baby TV
-http://45.235.37.228:80/babytv/index.m3u8
+#EXTINF:-1  group-title="TN"
+http://181.209.37.74:8001/play/a097/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Boomerang", Boomerang
-http://45.235.37.228:80/boomerang/index.m3u8
+#EXTINF:-1  group-title="Rural"
+http://181.209.37.74:8001/play/a06k/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Cine Latino", Cine Latino
-http://45.235.37.226/cinelatino/index.m3u8
+#EXTINF:-1  group-title="Volver"
+http://181.209.37.74:8001/play/a066/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Golden Premier", Golden Premier
-http://45.235.37.226/goldenpremier/index.m3u8
 
-#EXTINF:-1  group-title="NatGeo", NatGeo
-http://45.235.37.226/natgeohd/index.m3u8
 
-#EXTINF:-1  group-title="NTN24", NTN24
-http://45.235.37.226/ntn24/index.m3u8
 
-#EXTINF:-1  group-title="RCN Novelas", RCN Novelas
+#EXTINF:-1  group-title="Fox Sports"
+http://181.209.37.74:8001/play/a085/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="Fox Sports 2"
+http://181.209.37.74:8001/play/a09b/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="Fox Sports 3"
+http://181.209.37.74:8001/play/a06y/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="TNT Sports"
+http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="ESPN"
+http://181.209.37.74:8001/play/a099/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="ESPN 2"
+http://181.209.37.74:8001/play/a098/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="ESPN 3"
+http://181.209.37.74:8001/play/a09a/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="ESPN 4"
+http://181.209.37.74:8001/play/a084/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="ESPN Premium"
+http://181.209.37.74:8001/play/a086/index.m3u8?token=miguel2026
+
+
+
+
+#EXTINF:-1  group-title="RCN Novelas"
 http://45.235.37.226/rcnnovelas/index.m3u8
 
-#EXTINF:-1  group-title="TNT Novelas", TNT Novelas
-http://45.235.37.227:80/tbs/index.m3u8
+#EXTINF:-1  group-title="TNT Novelas"
+http://181.209.37.74:8001/play/a08e/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Tooncast", Tooncast
-http://45.235.37.228:80/tooncast/index.m3u8
+#EXTINF:-1  group-title="Las Estrellas"
+http://181.209.37.74:8001/play/a07x/index.m3u8?token=miguel2026
 
-#EXTINF:-1  group-title="Warner", Warner
-http://45.235.37.226/warner/index.m3u8
-
-#EXTINF:-1  group-title="Cartoonito", Cartoonito
-http://45.235.37.227:80/cartoonito/index.m3u8
-
-#EXTINF:-1  group-title="Animal Planet", Animal Planet
-http://45.235.37.227:80/animalplanethd/index.m3u8
-
-#EXTINF:-1  group-title="AXN", AXN
-http://45.235.37.226/axnhd/index.m3u8
-
-#EXTINF:-1  group-title="BIT ME", BIT ME
-http://45.235.37.227:80/bitmehd/index.m3u8
-
-#EXTINF:-1  group-title="Cartoon Network", Cartoon Network
-http://45.235.37.226/cartoonnetworkhd/index.m3u8
-
-#EXTINF:-1  group-title="Cinemax", Cinemax
-http://45.235.37.226/cinemaxhd/index.m3u8
-
-#EXTINF:-1  group-title="Dreamworks", Dreamworks
-http://45.235.37.226/dreamworks/index.m3u8
-
-#EXTINF:-1  group-title="Discovery", Discovery
-http://45.235.37.226/discoveryhd/index.m3u8
-
-#EXTINF:-1  group-title="Discovery Kids", Discovery Kids
-http://45.235.37.226/discoverykidshd/index.m3u8
-
-#EXTINF:-1  group-title="Disney HD", Disney HD
-http://45.235.37.226/disneyhd/index.m3u8
-
-#EXTINF:-1  group-title="FMH Family", FMH Family
-http://45.235.37.228:80/fmhfamily/index.m3u8
-
-#EXTINF:-1  group-title="FMH Kids", FMH Kids
-http://45.235.37.228:80/fmhkids/index.m3u8
-
-#EXTINF:-1  group-title="Golden", Golden
-http://45.235.37.227:80/goldenhd/index.m3u8
-
-#EXTINF:-1  group-title="Golden Edge", Golden Edge
-http://45.235.37.226/goldenedgehd/index.m3u8
-
-#EXTINF:-1  group-title="History", History
-http://45.235.37.226/historyhd/index.m3u8
-
-#EXTINF:-1  group-title="Las Estrellas", Las Estrellas
-http://45.235.37.227:80/lasestrellashd/index.m3u8
-
-#EXTINF:-1  group-title="Nick", Nick
-http://45.235.37.226/nickhd/index.m3u8
-
-#EXTINF:-1  group-title="Pasiones", Pasiones
+#EXTINF:-1  group-title="Pasiones"
 http://45.235.37.226/pasioneshd/index.m3u8
 
-#EXTINF:-1  group-title="Sony", Sony
-http://45.235.37.226/sonyhd/index.m3u8
 
-#EXTINF:-1  group-title="Space", Space
+
+#EXTINF:-1  group-title="A&E"
+http://181.209.37.74:8001/play/a09h/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="AMC Series"
+http://181.209.37.74:8001/play/a073/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="FX"
+http://181.209.37.74:8001/play/a070/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="Sony"
+http://181.209.37.74:8001/play/a09c/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="AXN"
+http://181.209.37.74:8001/play/a09e/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="Warner"
+http://181.209.37.74:8001/play/a09d/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="Universal"
+http://181.209.37.74:8001/play/a09i/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="Sony"
+http://181.209.37.74:8001/play/a09c/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="TNT Series"
+http://181.209.37.74:8001/play/a08c/index.m3u8?token=miguel2026
+
+
+
+#EXTINF:-1  group-title="TNT"
+http://181.209.37.74:8001/play/a08b/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="Cine Sony"
+http://181.209.37.74:8001/play/a09j/index.m3u8?token=miguel2026
+
+#EXTINF:-1  group-title="Cine Latino"
+http://45.235.37.226/cinelatino/index.m3u8
+
+#EXTINF:-1  group-title="Golden Premier"
+http://45.235.37.226/goldenpremier/index.m3u8
+
+#EXTINF:-1  group-title="Cinemax"
+http://45.235.37.226/cinemaxhd/index.m3u8
+
+#EXTINF:-1  group-title="FMH Family"
+http://45.235.37.228:80/fmhfamily/index.m3u8
+
+#EXTINF:-1  group-title="Golden"
+http://45.235.37.227:80/goldenhd/index.m3u8
+
+#EXTINF:-1  group-title="Golden Edge"
+http://45.235.37.226/goldenedgehd/index.m3u8
+
+#EXTINF:-1  group-title="Space"
 http://45.235.37.226/spacehd/index.m3u8
 
-#EXTINF:-1  group-title="Studio Universal", Studio Universal
+#EXTINF:-1  group-title="Studio Universal"
 http://45.235.37.227:80/studiouniversalhd/index.m3u8
 
 
-#EXTINF:-1  group-title="Telehit Musica", Telehit Musica
+
+#EXTINF:-1  group-title="Telehit Musica"
 http://45.235.37.227:80/telehitmusicahd/index.m3u8
 
-#EXTINF:-1  group-title="TNT", TNT
-http://45.235.37.226/tnthd/index.m3u8
 
-#EXTINF:-1  group-title="Universal", Universal
-http://45.235.37.228:80/universalhd/index.m3u8
 
-#EXTINF:-1  group-title="Warner", Warner
-http://45.235.37.228:80/warnerhd/index.m3u8
+#EXTINF:-1  group-title="Baby TV"
+http://45.235.37.228:80/babytv/index.m3u8
+
+#EXTINF:-1  group-title="Nick"
+http://45.235.37.226/nickhd/index.m3u8
+
+#EXTINF:-1  group-title="Boomerang"
+http://45.235.37.228:80/boomerang/index.m3u8
+
+#EXTINF:-1  group-title="Tooncast"
+http://45.235.37.228:80/tooncast/index.m3u8
+
+#EXTINF:-1  group-title="Cartoonito"
+http://45.235.37.227:80/cartoonito/index.m3u8
+
+#EXTINF:-1  group-title="BIT ME"
+http://45.235.37.227:80/bitmehd/index.m3u8
+
+#EXTINF:-1  group-title="Cartoon Network"
+http://45.235.37.226/cartoonnetworkhd/index.m3u8
+
+#EXTINF:-1  group-title="Dreamworks"
+http://45.235.37.226/dreamworks/index.m3u8
+
+#EXTINF:-1  group-title="Discovery Kids"
+http://45.235.37.226/discoverykidshd/index.m3u8
+
+#EXTINF:-1  group-title="Disney HD"
+http://45.235.37.226/disneyhd/index.m3u8
+
+
+
+#EXTINF:-1  group-title="Antena 3"
+http://45.235.37.226/antena3/index.m3u8
+
+#EXTINF:-1  group-title="Discovery"
+http://45.235.37.226/discoveryhd/index.m3u8
+
+#EXTINF:-1  group-title="Animal Planet"
+http://45.235.37.226/animalplanet/index.m3u8
+
+#EXTINF:-1  group-title="History"
+http://45.235.37.226/historyhd/index.m3u8
+
+#EXTINF:-1  group-title="NatGeo"
+http://45.235.37.226/natgeohd/index.m3u8
+
+

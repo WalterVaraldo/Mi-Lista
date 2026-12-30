@@ -24,8 +24,8 @@ http://181.209.37.74:8001/play/a05u/index.m3u8?token=miguel2026
 #EXTINF:-1  group-title="C5N", C5N
 http://181.209.37.74:8001/play/a05v/index.m3u8?token=miguel2026
 
-#EXTINF:-1  tvg-name="Crónica TV" tvg-logo="https://i.imgur.com/k2Ku8Ib.png" tvg-id="CronicaTV.ar" tvg-chno="24.4" tvg-country="AR" group-title="Argentina",Crónica TV
-http://181.209.37.74:8001/play/a05w/index.m3u8?token=miguel2026
+#EXTINF:-1  tvg-name="Crónica TV" tvg-logo="https://i.imgur.com/k2Ku8Ib.png" tvg-id="CronicaTV.ar" group-title="Argentina",Crónica TV
+https://www.youtube.com/c/cronicatv/live
 
 #EXTINF:-1  group-title="La Nacion+", La Nacion+
 http://181.209.37.74:8001/play/a05y/index.m3u8?token=miguel2026
